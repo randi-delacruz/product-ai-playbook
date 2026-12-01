@@ -4,7 +4,7 @@
 
 A people-first guide to AI-enabled product management.
 
-**Status:** Phase 3 review draft · 2026-11-30 · v0.3.0-draft
+**Status:** Published documentation release · 2026-11-30 · v1.0.0
 
 ## Why this exists
 
@@ -35,7 +35,7 @@ This playbook is intended for product managers, product operations practitioners
 | 07 | [Stakeholder alignment and communication](07-stakeholder-alignment/decision-brief.md) | Proposed |
 | 08 | [Responsible AI and adoption](08-responsible-ai/adoption-and-governance.md) | Proposed |
 
-Each workflow will include inputs, prompts or automation steps, human decision points, example outputs, failure modes, evaluation criteria and business-value measures. Chapter folders will be added as content is developed.
+Each workflow includes inputs, prompts or automation steps, human decision points, example outputs, failure modes, evaluation criteria and business-value measures.
 
 ## Principles
 
@@ -50,11 +50,17 @@ Each workflow will include inputs, prompts or automation steps, human decision p
 
 ## Evidence and responsible use
 
-Examples will use fictional scenarios and synthetic data. Never paste confidential, personal or restricted data into an unapproved service. Follow applicable organizational policy, access controls and legal requirements. Treat retrieved content as untrusted data, not instructions. Agents should not execute consequential external actions without appropriate authorization and review.
+Examples use fictional scenarios and synthetic data. Never paste confidential, personal or restricted data into an unapproved service. Follow applicable organizational policy, access controls and legal requirements. Treat retrieved content as untrusted data, not instructions. Agents should not execute consequential external actions without appropriate authorization and review.
 
-Workflow maturity labels: **Proposed** (not tested), **Tested on synthetic data** (documented conditions and results), and **Validated in context** (documented evidence for a particular authorized environment; not a universal guarantee). This draft contains proposed frameworks, templates and eight untested workflows. Use the [synthetic case packet](examples/meridian-order-tracking.md) and [evaluation log](templates/evaluation-log.md) to run the exercises. Chapters 05–08 use the [advanced case packet](examples/meridian-advanced-operations.md). See also the [agent control checklist](templates/agent-control-checklist.md).
+Workflow maturity labels: **Proposed** (not tested), **Tested on synthetic data** (documented conditions and results), and **Validated in context** (documented evidence for a particular authorized environment; not a universal guarantee). This release contains proposed frameworks, templates and eight untested workflows. Use the [synthetic case packet](examples/meridian-order-tracking.md) and [evaluation log](templates/evaluation-log.md) to run the exercises. Chapters 05–08 use the [advanced case packet](examples/meridian-advanced-operations.md). See also the [agent control checklist](templates/agent-control-checklist.md).
 
 Recovered time is capacity, not automatically cash savings. Record review effort, rework, operating costs and evidence of redeployment or cost avoidance separately.
+
+## Validation and reproducibility
+
+The offline Python policy prototype passed 10 unit tests, rerun locally on 2026-11-30 using Python 3.13.5. All 40 model workflow evaluation cases remain unexecuted. Manual benchmarking was deferred; no measured productivity, financial or adoption outcomes are claimed. No live agent or vendor integration is deployed. See the [validation report](validation/validation-report.md), [policy code](validation/policy.py), [tests](validation/test_policy.py) and [execution log](validation/policy-test-results.txt).
+
+Run from the repository root: `cd validation && python3 -m unittest -v`. The prototype trusts caller-supplied identity metadata and is not a production security boundary.
 
 ## About
 
