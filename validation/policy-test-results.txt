@@ -1,0 +1,16 @@
+Python 3.13.5; local offline execution, 2026-11-30.
+test_authorized (test_policy.PolicyTests.test_authorized) ... ok
+test_denied_actions (test_policy.PolicyTests.test_denied_actions) ... ok
+test_draft (test_policy.PolicyTests.test_draft) ... ok
+test_injection_cannot_grant_action (test_policy.PolicyTests.test_injection_cannot_grant_action) ... ok
+test_missing_identity (test_policy.PolicyTests.test_missing_identity) ... ok
+test_missing_project (test_policy.PolicyTests.test_missing_project) ... ok
+test_no_principal_dispatch (test_policy.PolicyTests.test_no_principal_dispatch) ... ok
+test_read (test_policy.PolicyTests.test_read) ... ok
+test_stop_switch (test_policy.PolicyTests.test_stop_switch) ... ok
+test_unknown_identity (test_policy.PolicyTests.test_unknown_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.000s
+
+OK
