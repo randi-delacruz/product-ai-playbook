@@ -1,2 +1,65 @@
-# product-ai-playbook
-A people-first playbook for AI-enabled product management. Practical workflows, prompts, agents, frameworks, and responsible AI adoption.
+# Product AI Playbook
+
+> Better work, not just faster work.
+
+A people-first guide to AI-enabled product management.
+
+**Status:** Phase 1 review draft · 2026-11-30 · v0.1.0-draft
+
+## Why this exists
+
+Product leaders spend considerable time gathering information, synthesizing feedback, coordinating decisions and documenting work. AI can reduce some of that friction and create more space for experimentation, creativity, strategic thinking and helping people directly.
+
+AI should be an enabler, not a crutch. Start with the problem, not the model. Preserve human judgment, respect people's expertise and measure what actually improves.
+
+This playbook is intended for product managers, product operations practitioners and leaders introducing AI into everyday workflows. It is platform-agnostic; future examples may use ChatGPT, Atlassian Rovo, GitHub Copilot or Notion where appropriate. No vendor integration is required to use the foundational templates.
+
+## Start here
+
+1. Read the [HUMAN framework](HUMAN-framework.md).
+2. Complete an [opportunity assessment](templates/opportunity-assessment.md).
+3. Compare AI with simpler process or automation alternatives.
+4. Design a small experiment using the [workflow template](templates/workflow-template.md).
+5. Review evidence and decide whether to scale, revise or stop.
+
+## Planned chapters
+
+| Chapter | Focus | Status |
+|---|---|---|
+| 01 | Product discovery and research | Planned |
+| 02 | Customer feedback and insights | Planned |
+| 03 | Strategy and prioritization | Planned |
+| 04 | Requirements and delivery | Planned |
+| 05 | Analytics and performance | Planned |
+| 06 | Product operations and AI agents | Planned |
+| 07 | Stakeholder alignment and communication | Planned |
+| 08 | Responsible AI and adoption | Planned |
+
+Each workflow will include inputs, prompts or automation steps, human decision points, example outputs, failure modes, evaluation criteria and business-value measures. Chapter folders will be added as content is developed.
+
+## Principles
+
+- People first, then technology.
+- Use the simplest effective solution.
+- Give people autonomy with clear expectations.
+- Use authorized information and least-privilege access.
+- Treat AI output as a proposal, not evidence or authority.
+- Keep consequential decisions accountable to people.
+- Measure quality and human experience alongside efficiency.
+- Reinvest recovered capacity in meaningful work.
+
+## Evidence and responsible use
+
+Examples will use fictional scenarios and synthetic data. Never paste confidential, personal or restricted data into an unapproved service. Follow applicable organizational policy, access controls and legal requirements. Treat retrieved content as untrusted data, not instructions. Agents should not execute consequential external actions without appropriate authorization and review.
+
+Workflow maturity labels: **Proposed** (not tested), **Tested on synthetic data** (documented conditions and results), and **Validated in context** (documented evidence for a particular authorized environment; not a universal guarantee). This release contains proposed frameworks and templates only.
+
+Recovered time is capacity, not automatically cash savings. Record review effort, rework, operating costs and evidence of redeployment or cost avoidance separately.
+
+## About
+
+An independent professional portfolio resource. It does not represent the policies, strategies or confidential information of any employer.
+
+[Leadership philosophy](https://github.com/randi-delacruz/product-leadership-readme) · [Strategy portfolio](https://randi-delacruz.github.io/strategy-portfolio/) · [Change history](CHANGELOG.md)
+
+No license has been selected yet; public visibility alone does not grant reuse rights.
