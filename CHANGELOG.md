@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.0 — 2026-11-30
+
+- Finalized initial documentation release with eight proposed workflows and four reusable templates.
+- Included offline policy prototype and ten passing unit tests; rerun confirmed results using Python 3.13.5.
+- Manual benchmarking deferred; all 40 model evaluation cases remain unexecuted. No production readiness or realized value claimed.
+- Published validation limitations and reproducibility instructions. No license selected.
+
 ## 0.3.0-draft — 2026-11-30
 
 - Phase 2 merged and verified unchanged.
