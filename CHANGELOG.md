@@ -1,11 +1,18 @@
 # Changelog
 
+## 0.3.0-draft — 2026-11-30
+
+- Phase 2 merged and verified unchanged.
+- Added four advanced workflow guides, synthetic advanced operations packet and agent control checklist.
+- Expanded evaluation log to all eight workflows (40 proposed cases, none executed).
+- No live agents, integrations or schedules deployed. Phase 3 remains on a public review branch.
+
 ## 0.2.0-draft — 2026-11-30
 
 - Phase 1 foundation merged and verified unchanged.
 - Added four core workflow guides, a shared synthetic case packet and evaluation log.
 - All 20 proposed evaluation cases remain unexecuted; expected outputs are reference answers, not model results.
-- Phase 2 remains on a separate review branch.
+- At the time of drafting, Phase 2 remained on a separate review branch.
 
 ## 0.1.0-draft — 2026-11-30
 
