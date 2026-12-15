@@ -1,0 +1,5 @@
+# Exercise 01 — deterministic ingestion
+Goal: implement and test CSV validation before any AI call. No API key or spend needed.
+From repository root, create a virtual environment and install pytest. In this folder create ingestion.py and tests/test_ingestion.py.
+Implement load_feedback(csv_text: str) returning unique records and duplicate IDs. Required columns: feedback_id, source, text. Reject missing columns, blank required values, conflicting duplicate IDs, >50 unique records or text >2000 characters. Preserve text (except surrounding whitespace); trim IDs and source. Identical duplicate rows count once. Header-only CSV returns empty records. Use Python csv.DictReader and io.StringIO. Reject malformed row widths and duplicate headers. No model calls.
+Write tests first: valid two rows, identical duplicate, conflicting duplicate, missing column, blank ID, header-only, malformed row, oversize batch/text. Run python -m pytest -q from this folder. Review failures, then implement until tests pass. Record actual results; do not claim tests ran until executed. Commit only to feature/v2-customer-intelligence-mvp after review.
